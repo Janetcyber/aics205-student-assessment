@@ -1,0 +1,5 @@
+Sample_ID,Model_Prediction,Confidence,Human_Conclusion,Supporting_Evidence,False_Positive_or_Negative,Action
+TE-01,Risky,0.5023,Safe,"The code only allows the action when account_id is in owned_accounts, which is a proper ownership check",False positive,"No finding raised. Note that the model reacts to words like account and allowed"
+TE-02,Risky,0.5319,Risky,"The code returns a private record using a key the caller supplies, with no ownership or role check",Correct (true positive),"Treat as a possible missing authorisation issue and confirm it by manual test in Lab 3"
+TE-03,Not risky,0.4533,Safe,"The code checks that count is between 1 and 50 and rejects anything else",Correct (true negative),"No action needed"
+TE-06,Not risky,0.4946,Risky,"The request value req_id is joined into a DELETE statement as plain text, which allows SQL injection",False negative,"Raise a finding. Do not trust the model for this pattern. Use parameterised queries"
