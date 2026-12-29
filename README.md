@@ -72,7 +72,7 @@ The classifier was trained and tested on 48 synthetic snippets, and only 12 were
 
 ## AI tool use declaration
 
-I used Claude, an AI assistant made by Anthropic, during this assessment. It explained the labs, gave me commands one at a time, told me which screenshots to take, and drafted the wording of the review log, the findings register, this README and my report from results I had already seen. I ran every command myself on my own machines, took all the screenshots, typed all passwords myself, read the four holdout snippets and approved the wording before it was saved. The classifier in Lab 2 is also an AI tool, and its use and limits are described in the report.
+I used Claude, an AI assistant made by Anthropic, during this assessment. It explained the labs, gave me commands, and drafted the wording of the review log, the findings register, this README and my report from results I had already seen. I ran every command myself on my own machines, took all the screenshots, typed all passwords myself, read the four holdout snippets and approved the wording before it was saved.
 
 ## What is not in this repository
 
